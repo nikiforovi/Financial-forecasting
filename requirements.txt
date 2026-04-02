@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+yfinance
+prophet
+pandas
+scikit-learn
+joblib
+pytest
+httpx
+pydantic-settings
